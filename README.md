@@ -162,20 +162,3 @@ at the project root. The proposed design keeps voice as a thin layer that
 produces structured requests only; validation and persistence stay in
 ordinary app code, through the same `ConsumptionLog` path touch logging
 already uses.
-
-## Design notes worth knowing as a CS student
-
-- **Type-only imports matter with Babel.** Expo/React Native uses Babel (not
-  `tsc`) to strip TypeScript per-file, without full type information. That
-  means Babel can't tell an `import { Food } from "./models"` is "only a
-  type, delete it at compile time" unless you write
-  `import type { Food } from "./models"`. Get this wrong and you get a
-  runtime `does not provide an export` crash on real devices even though
-  `tsc --noEmit` looks fine. Every type-only import in this codebase uses
-  `import type` for this reason.
-- **Planned vs. actual is a data modeling decision, not just a UI toggle.**
-  Because `ConsumptionLog` stands alone (with an optional link back to a
-  `PlannedItem`), logging "ate 3 orange slices instead of the planned gel"
-  doesn't require deleting or editing the plan — the plan stays exactly as
-  designed, and the log is the new fact layered on top. This is what makes
-  undo/edit of logs safe.
