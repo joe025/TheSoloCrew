@@ -1,0 +1,20 @@
+<settings>
+    <setting propertyKey="@Properties.foodPlan" title="@Strings.FoodPlanTitle" prompt="@Strings.FoodPlanPrompt">
+        <settingConfig type="alphaNumeric"/>
+    </setting>
+    <setting propertyKey="@Properties.servingKcal" title="@Strings.ServingKcalTitle">
+        <settingConfig type="numeric" min="25" max="600"/>
+    </setting>
+    <setting propertyKey="@Properties.replacementPct" title="@Strings.ReplacementPctTitle">
+        <settingConfig type="numeric" min="10" max="80"/>
+    </setting>
+    <setting propertyKey="@Properties.minGapMin" title="@Strings.MinGapTitle">
+        <settingConfig type="numeric" min="0" max="90"/>
+    </setting>
+    <setting propertyKey="@Properties.maxKcalPerHour" title="@Strings.MaxPerHourTitle">
+        <settingConfig type="numeric" min="100" max="600"/>
+    </setting>
+    <setting propertyKey="@Properties.gutHoldSeverity" title="@Strings.GutHoldSeverityTitle">
+        <settingConfig type="numeric" min="1" max="5"/>
+    </setting>
+</settings>

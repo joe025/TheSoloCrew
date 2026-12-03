@@ -1,0 +1,9 @@
+<fitContributions>
+    <fitField id="0" displayInChart="true" sortOrder="0" precision="0"
+        chartTitle="@Strings.KcalEatenChart" dataLabel="@Strings.KcalEatenLabel"
+        unitLabel="@Strings.KcalUnits" fillColor="#D27A2C"/>
+    <fitField id="1" displayInChart="false" sortOrder="1" precision="0"
+        dataLabel="@Strings.GutLabel" unitLabel="@Strings.GutLabel"/>
+    <fitField id="2" displayInActivitySummary="true" sortOrder="2" precision="0"
+        dataLabel="@Strings.TotalEatenLabel" unitLabel="@Strings.KcalUnits"/>
+</fitContributions>

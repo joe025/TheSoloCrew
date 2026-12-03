@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "SoloCrew",
+    "slug": "solocrew",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.solocrew.app"
+    },
+    "android": {
+      "package": "com.solocrew.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

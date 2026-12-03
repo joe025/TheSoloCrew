@@ -1,0 +1,10 @@
+<!-- Defaults match the phone app's DEFAULT_REFUEL_SETTINGS (src/core/fueling/refuel.ts). -->
+<properties>
+    <property id="servingKcal" type="number">100</property>
+    <property id="replacementPct" type="number">35</property>
+    <property id="minGapMin" type="number">20</property>
+    <property id="maxKcalPerHour" type="number">300</property>
+    <property id="gutHoldSeverity" type="number">4</property>
+    <!-- Plan code from the phone app's Garmin tab, e.g. "2 Gel:200;Bar:250". -->
+    <property id="foodPlan" type="string"></property>
+</properties>

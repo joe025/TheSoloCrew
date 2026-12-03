@@ -1,0 +1,19 @@
+<strings>
+    <string id="AppName">SoloCrew</string>
+
+    <!-- Settings, editable in the Garmin Connect app -->
+    <string id="FoodPlanTitle">Food plan</string>
+    <string id="FoodPlanPrompt">Paste the plan code from SoloCrew's Garmin tab</string>
+    <string id="ServingKcalTitle">Calories per serving (with no plan)</string>
+    <string id="ReplacementPctTitle">Replace this % of calories burned</string>
+    <string id="MinGapTitle">Minimum minutes between fuelings</string>
+    <string id="MaxPerHourTitle">Hourly intake cap (kcal)</string>
+    <string id="GutHoldSeverityTitle">Pause reminders after a symptom this severe (1-5)</string>
+
+    <!-- FIT fields saved with each run -->
+    <string id="KcalEatenLabel">Calories eaten</string>
+    <string id="KcalEatenChart">Calories eaten</string>
+    <string id="GutLabel">Gut symptom</string>
+    <string id="TotalEatenLabel">Total calories eaten</string>
+    <string id="KcalUnits">kcal</string>
+</strings>
