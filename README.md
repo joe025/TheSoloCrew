@@ -151,7 +151,7 @@ wiring existing pieces together, not a redesign.
   eaten, heart rate), calories by hour, which food came before each symptom,
   and planned vs. actual nutrition.
 
-## What's deferred (stubbed with a "coming soon" screen, data model ready)
+## What I Plan on Doing Next
 
 - Login, cloud sync, Garmin integration, voice input, AI-generated insights
 
