@@ -1,6 +1,6 @@
 # SoloCrew
 
-An adaptive fueling assistant for ultramarathon runners — a personal race crew that
+An adaptive fueling assistant for triathlon athletes and ultramarathon runners — a personal race crew that
 lives on your phone.
 ## 09/11/26
 This week, I focused on defining SoloCrew’s core problem: helping endurance athletes follow and adjust their fueling plans during long activities. I began researching carbohydrate intake guidelines, glucose and fructose absorption, GI distress, and gut training. I also reviewed existing fueling applications and began outlining the project’s functional requirements and minimum viable product.
